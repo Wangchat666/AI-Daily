@@ -6,7 +6,7 @@
 </style></head><body><header><div class="brand">AI DAILY <span>/ 研究简报</span></div><a href="https://github.com/Wangchat666/AI-Daily">查看归档仓库 ↗</a></header><main><section class="hero"><div class="eyebrow">NEWS · PAPERS · IDEAS</div><h1>信息很多，<br><em>值得深读的有这些。</em></h1><p>从 AI 动态到专业研究，为你挑出关键发现、解释阅读价值，并把真正值得追问的问题带回原文。</p><div id="status" role="status">正在加载日报…</div></section><div class="controls"><select id="date" aria-label="选择日报日期"></select><input id="search" type="search" placeholder="搜索标题、方法或关键词…" aria-label="搜索日报"><button id="refresh">刷新内容 ↻</button></div><nav class="filters" aria-label="领域筛选"></nav><section><div class="edition"><h2 id="heading">每日精选</h2><span id="count" class="muted"></span></div><p id="intro"></p><div id="grid"></div></section></main><footer>AI Daily · 日期采用北京时间。论文标明原始发布日期；预印本结论尚待进一步验证。本站提供研究资讯，不构成医疗或法律建议。<noscript>请启用 JavaScript 查看日报，或在仓库 data/daily.json 阅读原始内容。</noscript></footer>
 <script>
 let db={issues:[]},category='全部';const $=id=>document.getElementById(id);
-const categories=['全部','AI 动态','知识产权','生物医疗','通用方法'];
+const categories=['全部','AI 动态','知识产权','生物医疗','社会科学','AI for Society','通用方法'];
 for(const c of categories){const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',c===category);b.onclick=()=>{category=c;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};document.querySelector('.filters').append(b)}
 function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text||'';if(cls)e.className=cls;return e}
 function render(){
